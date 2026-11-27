@@ -1,0 +1,12 @@
+
+{
+  "name": "ROCK HUNTER AI",
+  "description": "An advanced AI-powered geological exploration platform featuring real-time camera-based mineral identification, GPS-assisted field mapping, smartphone sensor integration, and independent Gemini and Groq analysis for mineral classification, rarity assessment, provisional market valuation, and field discovery recommendations.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
